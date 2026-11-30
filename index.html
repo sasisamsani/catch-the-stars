@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catch the Stars</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #dff6ff;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        canvas {
+            border: 3px solid black;
+            background: #0b1630;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>⭐ Catch the Stars ⭐</h1>
+
+    <canvas id="gameCanvas"
+            width="900"
+            height="600">
+    </canvas>
+
+    <br>
+
+    <button onclick="restartGame()">Restart Game</button>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
